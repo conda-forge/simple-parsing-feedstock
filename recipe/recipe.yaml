@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: simple-parsing
-  version: "0.1.9"
+  version: "0.1.10"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/simple_parsing-${{ version }}.tar.gz
-  sha256: 0ff184ebaa6606420989ddbcb5650b21c62e2a59ec5388bc76c3343bda872cde
+  sha256: 3207f9b78033243391730c8eacb4e0acc4edf900e67171af1937391f1ad96062
 
 build:
   number: 0
